@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Selamat Akhir Tahun 2026</title>
+<style>
+:root{--bg1:#f6e8ff;--bg2:#ffd6c2;--fg:#2b1d4a;--mute:#6b5a8e;--env:#c8553d;--env2:#e07a5f;--flap:#d96a50;--paper:#fffaf0;--ink:#3b2a1a;--gold:#b7791f;--star:#b7791f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#0b0f2a;--bg2:#2a1450;--fg:#f6f0ff;--mute:#b9a9e0;--env:#8e2f4a;--env2:#b04565;--flap:#a23a58;--star:#ffd873;color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#0b0f2a;--bg2:#2a1450;--fg:#f6f0ff;--mute:#b9a9e0;--env:#8e2f4a;--env2:#b04565;--flap:#a23a58;--star:#ffd873;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;color:var(--fg);background:linear-gradient(160deg,var(--bg1),var(--bg2));font-family:Georgia,'Times New Roman',serif;text-align:center;overflow-x:hidden}
+.st{position:fixed;width:3px;height:3px;border-radius:50%;background:var(--star);opacity:.5;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.05;transform:scale(.5)}}
+.scene{width:100%;max-width:420px;position:relative;z-index:2}
+h1{font-size:clamp(1.5rem,6vw,2rem);margin:0 0 .3em;color:var(--gold)}
+.mute{color:var(--mute);font-size:.95rem;min-height:1.5em}
+.env{position:relative;width:min(86vw,340px);aspect-ratio:3/2;margin:46px auto 26px;cursor:pointer;-webkit-tap-highlight-color:transparent;animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.env.ready{filter:drop-shadow(0 0 18px var(--star))}
+.env.shake{animation:sh .45s}
+@keyframes sh{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.back{position:absolute;inset:0;background:var(--env);border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.letter{position:absolute;left:7%;right:7%;top:8%;height:82%;background:var(--paper);border-radius:6px;z-index:2;transition:transform .9s .4s ease;background-image:repeating-linear-gradient(transparent 0 16px,rgba(120,90,50,.18) 16px 17px);background-position:0 22px}
+.pocket{position:absolute;inset:0;background:var(--env2);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);z-index:3;border-radius:10px}
+.flap{position:absolute;top:0;left:0;right:0;height:56%;background:var(--flap);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease;z-index:4}
+.seal{position:absolute;left:50%;top:56%;width:15%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe08a,#c58a12);color:#7a4a00;display:flex;align-items:center;justify-content:center;font-size:1.3rem;z-index:5;box-shadow:0 3px 8px rgba(0,0,0,.35);transition:opacity .3s}
+.env.open{animation:none}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.env.open .letter{transform:translateY(-52%)}
+.env.open .seal{opacity:0}
+button{margin-top:14px;background:none;border:1px solid var(--mute);color:var(--mute);border-radius:999px;padding:8px 16px;font:inherit;font-size:.85rem;cursor:pointer}
+.ov{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));background:rgba(10,8,30,.6);overflow-y:auto}
+.ov.on{display:flex}
+.paper{width:100%;max-width:480px;background:var(--paper);color:var(--ink);border-radius:10px;padding:34px 24px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.4);transform:scale(.8);opacity:0;transition:transform .7s cubic-bezier(.2,1.2,.3,1),opacity .5s;background-image:radial-gradient(circle at top,rgba(255,215,120,.25),transparent 60%)}
+.ov.on .paper{transform:scale(1);opacity:1}
+.paper h2{font-size:clamp(1.6rem,7vw,2.2rem);line-height:1.2;margin:.1em 0 .5em;color:#a8650a}
+.paper p{line-height:1.75;font-size:1.05rem;margin:.8em 0}
+.ph{display:block;width:150px;height:150px;object-fit:cover;border-radius:50%;margin:6px auto 14px;border:4px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.3);opacity:0;animation:in 1s 6.2s forwards}
+.sig{font-style:italic;margin-top:1.2em}
+.w{display:inline-block;opacity:0;transform:translateY(12px)}
+.ov.on .w{animation:in .7s forwards;animation-delay:var(--d)}
+@keyframes in{to{opacity:1;transform:none}}
+.sp{font-size:2.6rem;margin:0;animation:pop 1.6s ease-in-out infinite}
+@keyframes pop{50%{transform:scale(1.18) rotate(8deg)}}
+.c{position:fixed;top:-20px;width:9px;height:14px;opacity:.9;z-index:11;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.fl{position:fixed;top:-50px;z-index:12;pointer-events:none;animation:fl2 linear forwards}
+@keyframes fl2{to{transform:translate(var(--x),115vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.fl{display:none}.c,.env,.sp{animation:none}.w{opacity:1;transform:none;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="scene">
+ <h1>Ada surat untukmu</h1>
+ <p class="mute" id="hint"></p>
+ <div class="env" id="env" role="button" aria-label="Buka surat">
+  <div class="back"></div><div class="letter"></div><div class="pocket"></div><div class="flap"></div><div class="seal">♥</div>
+ </div>
+ <p class="mute" id="cd"></p>
+ <button id="pv">Pratinjau surat</button>
+</div>
+
+<div class="ov" id="ov">
+ <div class="paper" id="paper">
+  <p class="sp">🎆</p>
+  <img class="ph" src="foto.jpg" alt="Foto" onerror="this.style.display='none'">
+  <h2 class="ty" data-t="Happy New Year"></h2>
+  <h2 class="ty" data-t="2027!"></h2>
+  <p class="ty" data-t="Semoga tahun baru ini penuh kebahagiaan, kesehatan, dan hal-hal baik."></p>
+  <p class="ty" data-t="Semoga semua impianmu di tahun 2027 satu per satu jadi kenyataan."></p>
+  <p class="ty" data-t="Selamat tahun baru, semoga tahun ini lebih indah dari kemarin. ✨"></p>
+  <p class="sig ty" data-t="Dengan hangat, dariku 💌"></p>
+  <button id="cl">Tutup surat</button>
+ </div>
+</div>
+
+<script>
+(function(){
+var T=new Date(2026,11,31,23,59,0).getTime();
+var env=document.getElementById('env'),ov=document.getElementById('ov'),hint=document.getElementById('hint'),cd=document.getElementById('cd');
+var preview=false,busy=false;
+for(var i=0;i<40;i++){var s=document.createElement('i');s.className='st';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=(Math.random()*3)+'s';document.body.appendChild(s)}
+function pad(n){return String(n).padStart(2,'0')}
+function unlocked(){return preview||Date.now()>=T}
+function tick(){var d=T-Date.now();
+ if(d<=0||preview){env.classList.add('ready');hint.textContent='Ketuk amplopnya 💌';cd.textContent=''}
+ else{env.classList.remove('ready');var s=Math.floor(d/1000);
+  hint.textContent='Surat ini baru bisa dibuka pukul 23:59, 31 Desember 2026';
+  cd.textContent='Tinggal '+Math.floor(s/86400)+' hari '+pad(Math.floor(s%86400/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60)}}
+function build(){var n=0;document.querySelectorAll('.ty').forEach(function(el){
+ el.innerHTML=el.dataset.t.split(' ').map(function(w){n++;return '<span class="w" style="--d:'+(7.4+n*0.12).toFixed(2)+'s">'+w+'</span>'}).join(' ')})}
+function confetti(){var cols=['#ffd873','#ff6b6b','#74c0fc','#b197fc','#69db7c'];
+ for(var i=0;i<50;i++){var e=document.createElement('i');e.className='c';e.style.left=Math.random()*100+'vw';e.style.background=cols[i%5];e.style.animationDuration=(3+Math.random()*4)+'s';e.style.animationDelay=(Math.random()*2)+'s';document.body.appendChild(e);setTimeout(function(x){x.remove()}.bind(null,e),9500)}}
+function flowers(){var f=['🌸','🌺','🌼','🌷','💮','🌹'];
+ for(var i=0;i<38;i++){var e=document.createElement('span');e.className='fl';e.textContent=f[i%6];e.style.left=(Math.random()*96)+'vw';e.style.fontSize=(18+Math.random()*20)+'px';e.style.setProperty('--x',((Math.random()-.5)*120)+'px');e.style.animationDuration=(2.6+Math.random()*1.2)+'s';e.style.animationDelay=(Math.random()*1.1)+'s';document.body.appendChild(e);setTimeout(function(x){x.remove()}.bind(null,e),6000)}}
+function petals(n,rx,ry,cy,fill,ex){var s='';for(var i=0;i<n;i++)s+='<ellipse cy="'+cy+'" rx="'+rx+'" ry="'+ry+'" fill="'+fill+'" '+(ex||'')+' transform="rotate('+(360/n*i)+')"/>';return s}
+function svgFlower(k){var b='';
+ if(k==0)b=petals(6,11,25,-24,'#ff8fba')+petals(6,5,17,-19,'#ffd6e8')+'<path d="M0 0V-20M0 0L-14-14M0 0L14-14" stroke="#8a4b00" stroke-width="2"/><circle cy="-20" r="3" fill="#6b3a00"/><circle cx="-14" cy="-14" r="3" fill="#6b3a00"/><circle cx="14" cy="-14" r="3" fill="#6b3a00"/>';
+ else if(k==1)b=petals(9,7,26,-23,'#f7f7ef','stroke="#c9c9b4" stroke-width="1.5"')+petals(9,4,15,-13,'#fff')+'<circle r="8" fill="#e8d66a"/><circle cx="-4" cy="-3" r="3" fill="#b89b20"/><circle cx="4" cy="2" r="3" fill="#b89b20"/>';
+ else if(k==2)b=petals(5,14,14,-23,'#ffb7cf','stroke="#ff8fb0"')+'<circle r="9" fill="#ffe27a"/>';
+ else b=petals(6,10,25,-24,'#fff','stroke="#e6c3d0" stroke-width="1.5"')+'<path d="M0 0V-18M0 0L-12-12M0 0L12-12" stroke="#e0a030" stroke-width="2"/><circle cy="-18" r="3" fill="#d9822b"/><circle cx="-12" cy="-12" r="3" fill="#d9822b"/><circle cx="12" cy="-12" r="3" fill="#d9822b"/>';
+ return '<svg viewBox="-55 -55 110 110" width="100%" height="100%">'+b+'</svg>'}
+function flowers2(){var em=['🌸','🌺','🌼','🌷','🌹','🌻','🪷'];
+ for(var i=0;i<130;i++){var e=document.createElement('span');e.className='fl';var z=80+Math.random()*120;
+  if(i%3==0){e.textContent=em[i%7];e.style.fontSize=z+'px'}else{e.innerHTML=svgFlower(i%4);e.style.width=e.style.height=z+'px'}
+  e.style.left=(Math.random()*110-10)+'vw';e.style.setProperty('--x',((Math.random()-.5)*140)+'px');
+  e.style.animationDuration=(3+Math.random()*2)+'s';e.style.animationDelay=(Math.random()*2.8)+'s';
+  document.body.appendChild(e);setTimeout(function(x){x.remove()},9500,e)}}
+env.onclick=function(){
+ if(busy)return;
+ if(!unlocked()){env.classList.remove('shake');void env.offsetWidth;env.classList.add('shake');return}
+ busy=true;env.classList.add('open');
+ setTimeout(function(){build();ov.classList.add('on');flowers2()},1300)};
+document.getElementById('cl').onclick=function(){ov.classList.remove('on');env.classList.remove('open');busy=false};
+document.getElementById('pv').onclick=function(){preview=true;tick();env.click()};
+tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
